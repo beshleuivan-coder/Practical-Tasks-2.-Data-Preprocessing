@@ -1,0 +1,13 @@
+id,name,age,city,salary,department
+1,Ivan,25.0,Kyiv,1500.0,IT
+2,Olia,30.0,Lviv,2000.0,HR
+3,Petro,28.0,Odessa,1800.0,Finance
+4,Nazar,,Ternopil,,IT
+5,Anna,22.0,Lviv,1200.0,
+7,Maria,27.0,Kyiv,1700.0,Marketing
+8,Iryna,29.0,,1900.0,HR
+9,Andrii,,Lviv,,
+10,Olha,26.0,Kyiv,1600.0,IT
+11,Dmytro,35.0,Odessa,2300.0,Finance
+12,Sofiia,24.0,Kyiv,,Marketing
+14,Kateryna,31.0,Lviv,2100.0,HR
